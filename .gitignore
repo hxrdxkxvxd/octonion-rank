@@ -1,0 +1,12 @@
+.lake/
+*.olean
+__pycache__/
+
+# LaTeX build artifacts
+paper/*.pdf
+paper/*.aux
+paper/*.log
+paper/*.out
+
+# paper stays local until published; README will link the arXiv version
+paper/
