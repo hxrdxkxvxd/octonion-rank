@@ -1,7 +1,7 @@
 # Bounds on the real tensor rank of octonion multiplication
 
 Lean 4 formalization and certificates for the paper *Bounds on the real tensor
-rank of octonion multiplication* (link on publication). For the structure tensor
+rank of octonion multiplication* ([arXiv link](https://arxiv.org/abs/2608.16649)). For the structure tensor
 `T_O` of octonion multiplication in `ℝ⁸ ⊗ ℝ⁸ ⊗ ℝ⁸`,
 
 ```
